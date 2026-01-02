@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "663291600544",
+    "project_id": "aichatapp-e4cda",
+    "storage_bucket": "aichatapp-e4cda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663291600544:android:890381114727c2e4a473c5",
+        "android_client_info": {
+          "package_name": "com.example.aichatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBP5Jef48fn6ejrSNF5MiQJqlNe5YVCEMQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
